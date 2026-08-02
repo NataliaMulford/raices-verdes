@@ -1,0 +1,15 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Dependencias (por si en el futuro usas Node)
+node_modules/
+
+# Variables de entorno
+.env

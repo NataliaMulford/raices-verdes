@@ -1,0 +1,65 @@
+:root{
+
+    /*==========================
+            COLORES
+    ==========================*/
+
+    --verde-principal:#2E7D32;
+
+    --verde-secundario:#388E3C;
+
+    --verde-claro:#81C784;
+
+    --verde-suave:#E8F5E9;
+
+    --amarillo:#FBC02D;
+
+    --amarillo-claro:#FFF9C4;
+
+    --blanco:#FFFFFF;
+
+    --gris:#555555;
+
+    --gris-claro:#F5F5F5;
+
+    --negro:#222222;
+
+    /*==========================
+            TIPOGRAFÍA
+    ==========================*/
+
+    --fuente:'Poppins',sans-serif;
+
+    /*==========================
+            TAMAÑOS
+    ==========================*/
+
+    --titulo:3rem;
+
+    --subtitulo:2rem;
+
+    --texto:1rem;
+
+    --pequeno:.9rem;
+
+    /*==========================
+            SOMBRAS
+    ==========================*/
+
+    --sombra:0 10px 30px rgba(0,0,0,.10);
+
+    --sombra-hover:0 15px 35px rgba(0,0,0,.20);
+
+    /*==========================
+            BORDES
+    ==========================*/
+
+    --radio:15px;
+
+    /*==========================
+            TRANSICIONES
+    ==========================*/
+
+    --transicion:.35s;
+
+}
